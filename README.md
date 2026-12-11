@@ -1,9 +1,8 @@
-# virtual-ram-pong
+# `virtual-ram-pong` — 256-Byte Virtual RAM Pong Engine
 
-Pong engine whose entire mutable game state (ball coordinates, signed velocities, paddle positions, scores, tick counter, and status flags) is stored directly inside a **256-byte Virtual RAM** array (`0x10..0x19`) with live hex-dump inspection.
+Playable Pong engine constrained to a simulated **256-byte virtual RAM** buffer with real-time memory-byte state inspection, paddle/ball physics, and unit tests in CI.
 
-## Run & Test
+## Run Tests
 ```bash
-python -m vrampong.game
 python -m unittest discover -s tests -v
 ```
